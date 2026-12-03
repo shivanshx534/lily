@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# Serve lily.html at the site root, since there is no index.html
+[[redirects]]
+  from = "/"
+  to = "/lily.html"
+  status = 200
